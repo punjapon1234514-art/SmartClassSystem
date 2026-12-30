@@ -1,0 +1,8 @@
+{
+  "recommendations": [
+    "esbenp.prettier-vscode",
+    "ritwickdey.LiveServer",
+    "mtxr.sqltools",
+    "dbaeumer.vscode-eslint"
+  ]
+}

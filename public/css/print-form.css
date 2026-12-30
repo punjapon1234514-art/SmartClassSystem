@@ -1,0 +1,281 @@
+/* ============================================================================
+   รูปแบบเอกสารทางการ A4 — เอกสารแลกชั่วโมงสอน/จัดสอนแทน/สอนชดเชย
+   มหาวิทยาลัยเทคโนโลยีราชมงคลสุวรรณภูมิ (คมชัด 100% เมื่อพิมพ์/บันทึก PDF)
+   ============================================================================ */
+
+.pdf-preview-stage {
+  background: #475569;
+  padding: 20px;
+  border-radius: 10px;
+  overflow-x: auto;
+}
+
+.official-a4-sheet {
+  width: 210mm;
+  min-height: 297mm;
+  margin: 0 auto;
+  background: #FFFFFF;
+  color: #000000;
+  padding: 13mm 14mm 12mm 16mm;
+  font-family: 'Sarabun', 'TH Sarabun New', 'Tahoma', sans-serif;
+  font-size: 13.5px;
+  line-height: 1.52;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+  position: relative;
+}
+
+.doc-docno-tag {
+  position: absolute;
+  top: 7mm;
+  right: 14mm;
+  font-size: 10px;
+  color: #444;
+}
+
+.doc-header-block {
+  text-align: center;
+  margin-bottom: 10px;
+  position: relative;
+}
+
+.doc-title {
+  font-size: 16.5px;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.doc-university {
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.doc-date-row {
+  text-align: right;
+  margin: 6px 0 8px;
+  padding-right: 18px;
+}
+
+.doc-dotted {
+  display: inline-block;
+  border-bottom: 1px dotted #111;
+  padding: 0 6px;
+  text-align: center;
+  min-width: 36px;
+  line-height: 1.25;
+  vertical-align: baseline;
+  color: #0B1F3A;
+  font-weight: 500;
+}
+
+.doc-dotted.left {
+  text-align: left;
+  padding-left: 8px;
+}
+
+.doc-dotted.w-sm { min-width: 44px; }
+.doc-dotted.w-md { min-width: 96px; }
+.doc-dotted.w-lg { min-width: 190px; }
+.doc-dotted.w-xl { min-width: 265px; }
+.doc-dotted.w-full { width: 72%; text-align: left; }
+
+.doc-line {
+  margin-bottom: 5px;
+}
+
+.doc-indent {
+  padding-left: 38px;
+}
+
+.doc-indent-2 {
+  padding-left: 62px;
+}
+
+.doc-checkbox {
+  display: inline-block;
+  width: 13px;
+  height: 13px;
+  border: 1px solid #000;
+  text-align: center;
+  line-height: 11px;
+  font-size: 11px;
+  margin-right: 4px;
+  margin-left: 8px;
+  vertical-align: middle;
+  font-family: Arial, sans-serif;
+}
+
+.doc-checkbox.first {
+  margin-left: 0;
+}
+
+.doc-signature-requester {
+  text-align: right;
+  margin: 18px 8px 12px 0;
+  line-height: 1.6;
+}
+
+.doc-detail-heading {
+  margin: 8px 0 4px;
+  font-weight: 600;
+}
+
+.doc-block-date-line {
+  text-align: center;
+  margin: 10px 0 6px;
+  font-size: 13.5px;
+}
+
+table.official-table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+  margin-bottom: 8px;
+  font-size: 11.5px;
+}
+
+table.official-table th,
+table.official-table td {
+  border: 1px solid #111;
+  padding: 3px 4px;
+  text-align: center;
+  vertical-align: middle;
+  word-wrap: break-word;
+}
+
+table.official-table thead th {
+  background: #F4F5F7;
+  font-weight: 700;
+  line-height: 1.25;
+  color: #000;
+}
+
+table.official-table tbody td {
+  height: 27px;
+  color: #0B1F3A;
+}
+
+table.official-table tbody td.course-cell {
+  text-align: left;
+  padding-left: 5px;
+  font-size: 11px;
+}
+
+.doc-approval-section {
+  margin-top: 16px;
+  padding-left: 28px;
+  line-height: 1.75;
+}
+
+.doc-approval-title {
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.doc-remarks {
+  margin-top: 14px;
+  font-size: 12px;
+  line-height: 1.5;
+  display: flex;
+  gap: 10px;
+}
+
+.doc-remarks-label {
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.doc-remarks ol {
+  margin: 0;
+  padding-left: 18px;
+}
+
+/* Report A4 Print View */
+.report-print-sheet {
+  width: 297mm;
+  min-height: 200mm;
+  margin: 0 auto;
+  background: #FFFFFF;
+  color: #000;
+  padding: 12mm 14mm;
+  font-family: 'Sarabun', sans-serif;
+  font-size: 12.5px;
+}
+
+.report-print-header {
+  text-align: center;
+  border-bottom: 2px solid #0B1F3A;
+  padding-bottom: 10px;
+  margin-bottom: 14px;
+}
+
+.report-print-header h2 {
+  color: #0B1F3A;
+  font-size: 18px;
+  margin: 0;
+}
+
+.report-print-header p {
+  margin: 3px 0 0;
+  font-size: 13px;
+  color: #333;
+}
+
+/* Print media: Print ONLY the dedicated #printContainer */
+#printContainer {
+  display: none;
+}
+
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 0;
+  }
+
+  body.print-landscape {
+    /* Optional class for report landscape */
+  }
+
+  body > *:not(#printContainer) {
+    display: none !important;
+  }
+
+  #printContainer {
+    display: block !important;
+    background: #FFFFFF !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .official-a4-sheet {
+    box-shadow: none !important;
+    margin: 0 !important;
+    width: 210mm !important;
+    min-height: 296mm !important;
+    padding: 12mm 14mm 10mm 16mm !important;
+    page-break-after: auto;
+  }
+
+
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  .report-print-sheet .schedule-table {
+    min-width: 0 !important;
+    width: 100% !important;
+    font-size: 10px !important;
+  }
+
+  .report-print-sheet .schedule-table td {
+    height: 62px !important;
+  }
+
+  .report-print-sheet {
+    box-shadow: none !important;
+    margin: 0 !important;
+    width: 100% !important;
+    padding: 10mm !important;
+  }
+}

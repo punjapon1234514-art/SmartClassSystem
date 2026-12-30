@@ -1,0 +1,21 @@
+{
+  "name": "rmutsb-makeup-system",
+  "version": "1.0.0",
+  "description": "ระบบบริหารจัดการเอกสารแลกชั่วโมงสอน/จัดสอนแทน/สอนชดเชย มทร.สุวรรณภูมิ (Node.js + Supabase + Vercel)",
+  "main": "server.js",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "hash": "node scripts/hash-password.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.49.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2"
+  }
+}
